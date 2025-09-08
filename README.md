@@ -9,11 +9,11 @@ O projeto utiliza **Node.js + Express** no backend e **HTML/CSS/JS** no frontend
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/jogo-escudos.git
+   git clone https://github.com/Marcondes05/Aula05_TP_CC
    ```
 2. Acesse a pasta:
    ```bash
-   cd jogo-escudos
+   cd Aula05_TP_CC
    ```
 3. Instale as dependências:
    ```bash
