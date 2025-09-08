@@ -1,26 +1,130 @@
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background: #f4f4f4;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #4d4a4a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-h1 {
-    margin: 20px 0;
-    color: #333;
+h1, h2 {
+  color: #ffffff;
+}
+
+#login {
+  margin-top: 100px;
+  text-align: center;
+}
+
+#login input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+
+#login button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  font-size: 16px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#login button:hover {
+  background: #555;
+}
+
+#game {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 20px;
+  width: 90%;
+  gap: 30px;
 }
 
 #container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 80vh;
+  flex: 2;
+  text-align: center;
 }
 
 #escudo {
-    max-width: 70%;
-    max-height: 70%;
-    border: 3px solid #333;
-    border-radius: 15px;
-    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+  max-width: 300px;
+  max-height: 300px;
+  border: 3px solid #333;
+  border-radius: 15px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+}
+
+#alternativas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+#alternativas button {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ddd;
+  transition: 0.3s;
+}
+
+#alternativas button:hover:not(:disabled) {
+  background: #bbb;
+}
+
+#alternativas button:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#timer {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 15px;
+}
+
+#ranking {
+  flex: 1;
+  background: #fff;
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+#ranking h2 {
+  margin-top: 0;
+}
+
+#lista-ranking {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#lista-ranking li {
+  padding: 8px;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+#lista-ranking li:first-child {
+  font-weight: bold;
+  color: #2a7;
 }

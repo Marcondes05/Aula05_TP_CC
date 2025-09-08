@@ -207,5 +207,103 @@
     "alternativas": [
       "Hajduk Split"
     ]
+  },
+  {
+    "id": 21,
+    "nome": "Palmeiras",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/9a/9a80a0b7f4-450.webp",
+    "alternativas": []
+  },
+  {
+    "id": 22,
+    "nome": "Atlético Mineiro",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/54/5452c67b8f-450.webp",
+    "alternativas": [
+      "Galo"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Náutico",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/d6/d65e569557-450.webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Gremio",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/c3/c3c8514dd2-450.webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Coritiba",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/8f/8f3a051254-450.webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Atlético de Madrid",
+    "pais": "Espanha",
+    "liga": "La Liga",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRZmUUyAzRQbDVsrZ3346LKr42Fv-ghcZGiA&s",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Club Brugge",
+    "pais": "Bélgica",
+    "liga": "Liga Pro",
+    "url": "https://pt.quizur.com/_image?href=https%3A%2F%2Fimg.quizur.com%2Ff%2Fimg644aaaf406a743.48330760.png%3FlastEdited%3D1682615030&w=400&h=400&f=webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Avai",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://pt.quizur.com/_image?href=https%3A%2F%2Fimg.quizur.com%2Ff%2Fimg643eca43edece2.58993450.png%3FlastEdited%3D1681836618&w=400&h=400&f=webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Real Sociedad",
+    "pais": "Espanha",
+    "liga": "La Liga",
+    "url": "https://pt.quizur.com/_image?href=https%3A%2F%2Fimg.quizur.com%2Ff%2Fimg63e53e59de3fe6.98584190.PNG%3FlastEdited%3D1675968106&w=400&h=400&f=webp",
+    "alternativas": [
+      ""
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "América Mineiro",
+    "pais": "Brasil",
+    "liga": "Brasileirão",
+    "url": "https://www.jetpunk.com/img/user-img/76/76245cc7c3-450.webp",
+    "alternativas": [
+      ""
+    ]
   }
 ]
