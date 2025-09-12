@@ -17,10 +17,17 @@
   <div id="game" style="display:none;">
     <h1>Qual é o escudo?</h1>
     <div id="container">
+      <div class="timer-wrapper">
+        <svg class="timer-svg" width="100" height="100">
+          <circle class="timer-bg" cx="50" cy="50" r="45"/>
+          <circle id="timer-circle" class="timer-circle" cx="50" cy="50" r="45"/>
+        </svg>
+        <div id="timer-text" class="timer-text">10</div>
+      </div>
       <img id="escudo" src="" alt="Escudo aparecerá aqui">
     </div>
+
     <div id="alternativas"></div>
-    <p id="timer">Tempo: 15</p>
 
     <div id="ranking">
       <h2>Ranking</h2>

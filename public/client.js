@@ -1,8 +1,9 @@
 const socket = io();
 
 let nome = "";
-let tempoRestante = 15;
+let tempoRestante = 10;
 let timer;
+let intervalAnim;
 
 // Entrar no jogo
 document.getElementById("entrar").addEventListener("click", () => {
@@ -14,9 +15,11 @@ document.getElementById("entrar").addEventListener("click", () => {
   }
 });
 
-// Quando receber um escudo + alternativas
+// Receber escudo + alternativas
 socket.on("escudo", (data) => {
-  document.getElementById("escudo").src = data.url;
+  const escudoImg = document.getElementById("escudo");
+  escudoImg.style.opacity = 0;
+  setTimeout(() => { escudoImg.src = data.url; escudoImg.style.opacity = 1; }, 300);
 
   const alternativasDiv = document.getElementById("alternativas");
   alternativasDiv.innerHTML = "";
@@ -28,19 +31,38 @@ socket.on("escudo", (data) => {
     alternativasDiv.appendChild(btn);
   });
 
-  // Timer
+  startTimer(data.nome);
+});
+
+// Start timer com animação
+function startTimer(correta) {
   clearInterval(timer);
-  tempoRestante = 15;
-  document.getElementById("timer").textContent = "Tempo: " + tempoRestante;
+  clearInterval(intervalAnim);
+  tempoRestante = 10;
+  const timerCircle = document.getElementById("timer-circle");
+  timerCircle.style.strokeDashoffset = 0;
+  document.getElementById("timer-text").textContent = tempoRestante;
+
+  const radius = 45;
+  const circumference = 2 * Math.PI * radius;
+  timerCircle.style.strokeDasharray = circumference;
+
   timer = setInterval(() => {
     tempoRestante--;
-    document.getElementById("timer").textContent = "Tempo: " + tempoRestante;
-    if (tempoRestante <= 0) clearInterval(timer);
+    document.getElementById("timer-text").textContent = tempoRestante;
+    const offset = circumference - (tempoRestante / 10) * circumference;
+    timerCircle.style.strokeDashoffset = offset;
+
+    if (tempoRestante <= 0) {
+      clearInterval(timer);
+      mostrarRespostaTimeout(correta);
+    }
   }, 1000);
-});
+}
 
 // Responder
 function responder(resposta, correta) {
+  clearInterval(timer);
   socket.emit("responder", { nome, resposta, correta });
 }
 
@@ -48,11 +70,29 @@ function responder(resposta, correta) {
 socket.on("feedback", ({ correta, respostaJogador }) => {
   const botoes = document.querySelectorAll("#alternativas button");
   botoes.forEach(btn => {
-    if (btn.textContent === correta) btn.style.background = "green";
-    else if (btn.textContent === respostaJogador) btn.style.background = "red";
     btn.disabled = true;
+    if (btn.textContent === correta) {
+      btn.classList.add("acerto");
+    } else if (btn.textContent === respostaJogador) {
+      btn.classList.add("erro");
+    }
   });
+  setTimeout(() => {
+    socket.emit("proxima");
+  }, 2000);
 });
+
+// Quando o tempo acaba sem resposta
+function mostrarRespostaTimeout(correta) {
+  const botoes = document.querySelectorAll("#alternativas button");
+  botoes.forEach(btn => {
+    btn.disabled = true;
+    if (btn.textContent === correta) btn.classList.add("acerto");
+  });
+  setTimeout(() => {
+    socket.emit("proxima");
+  }, 2000);
+}
 
 // Ranking
 socket.on("ranking", (ranking) => {
