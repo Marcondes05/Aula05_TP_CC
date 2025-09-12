@@ -41,7 +41,7 @@ O projeto utiliza **Node.js + Express** no backend e **HTML/CSS/JS** no frontend
 
 ## 🏆 Ranking
 
-- Cada acerto vale **1 pontos**.  
+- Cada acerto vale **10 pontos**.  
 - O ranking é exibido em uma **caixa em baixo das alternativas na tela**, mostrando a pontuação acumulada.  
 
 ---
